@@ -1,0 +1,117 @@
+<html>
+    <head>
+        <title>About Me</title>
+        <style>
+            body{
+                background-color: aquamarine;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            table {
+                background-color: aquamarine;
+                width: 600px;
+            }
+            td {
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div style="text-align: center;">
+            <img src="DeLong.jpg">
+        </div>
+        <form>
+            <h2>Travel Expense Report</h2>
+            <hr>
+            <div style="display: inline-block">
+                <lable for="firstname">1) First Name:</lable>
+                <input type="text" name="firstname">
+                <lable for="lastname">Last Name:</lable>
+                <input type="text" name="lastname">
+            </div><br>
+            <br>
+            <div>
+                <lable for="socialNu">2) Social Security Number:</lable>
+                <input type="text" name="socialNu">
+            </div><br>
+            <br>
+            <div>
+                <lable for="depart">3) Department</lable>
+                <select id="depart" name="depart">
+                    <option>Accounting</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <lable for="describe">4) Describe the purpose of your trip.</lable><br><br>
+                <textarea style="width: 550px; height:50px"></textarea>
+            </div>
+            <br>
+            <div>
+                <lable for="itemize">5) Itemize your travel expenses</lable><br><br>
+                <table border="1">
+                    <thead style="font-weight: bold; text-align: center;">
+                        <td>Date</td>
+                        <td>Description</td>
+                        <td>Category</td>
+                        <td>Amount</td>
+                    </thead>
+                    <tr>
+                        <td><input type="date"></td>
+                        <td><input type="text"></td>
+                        <td>
+                            <select >
+                                <option>Meal</option>
+                            </select>
+                        </td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="date"></td>
+                        <td><input type="text"></td>
+                        <td>
+                            <select >
+                                <option>Meal</option>
+                            </select>
+                        </td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="date"></td>
+                        <td><input type="text"></td>
+                        <td>
+                            <select >
+                                <option>Meal</option>
+                            </select>
+                        </td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="date"></td>
+                        <td><input type="text"></td>
+                        <td>
+                            <select >
+                                <option>Meal</option>
+                            </select>
+                        </td>
+                        <td><input type="text"></td>
+                    </tr>
+                </table>
+            </div>
+            <br>
+            <div>
+                <lable for="summit">6) Have you submmitted your receipts?</lable><br><br>
+                <div style="display: inline-block;">
+                    <input type="button" value="Submit travel expenses">
+                    <input type="button" value="Reset">
+                </div>
+            </div>
+            <p>Question? Contact debbie Larson in Accounting (ext 2150)</p>
+            <br>
+            </div>
+            <br>
+
+
+            
+        </form>
+    </body>
+</html>
